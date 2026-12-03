@@ -48,6 +48,7 @@ This assessment was conducted in a controlled virtual lab environment for educat
 
 ## Security Audit and Remediation Evidence
 This evidence folder contains screenshots documenting the initial security assessment, security weaknesses, system hardening, remediation activities, and final security verification.
+
 [View Security Evidence Screenshots](Github-Evidence/)
 
 
