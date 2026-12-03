@@ -41,6 +41,6 @@ This hands-on cybersecurity project demonstrates Linux security auditing, risk a
 This assessment was conducted in a controlled virtual lab environment for educational and professional development purposes.
 
 ## Security Assessment Report
-[View the Security Assessment Report](
+[View the Security Assessment Report](Linux-GRC-Security-Assessment-Report.pdf)
 
 
